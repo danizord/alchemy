@@ -836,9 +836,15 @@ importers:
       '@alchemy.run/test':
         specifier: workspace:*
         version: link:packages/alchemy-test
+      '@anomaly/tear':
+        specifier: 0.3.1
+        version: 0.3.1(effect@4.2.0)(typescript@7.1.0-beta)(vitest@5.0.4)
       '@effect/tsgo':
         specifier: 'catalog:'
         version: 0.73.2
+      '@tanstack/oracles':
+        specifier: 0.0.7
+        version: 0.0.7(fast-check@4.11.0)(vitest@5.0.4)
       '@types/bun':
         specifier: 'catalog:'
         version: 1.4.3
@@ -848,6 +854,9 @@ importers:
       alchemy:
         specifier: workspace:*
         version: link:packages/alchemy
+      fast-check:
+        specifier: 4.11.0
+        version: 4.11.0
       husky:
         specifier: 'catalog:'
         version: 9.1.7
@@ -866,6 +875,12 @@ importers:
       typescript:
         specifier: 'catalog:'
         version: 7.1.0-beta
+      vite:
+        specifier: 'catalog:'
+        version: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
 
   benchmark/container:
     dependencies:
@@ -4406,7 +4421,7 @@ importers:
         version: link:../../packages/alchemy-test
       prisma:
         specifier: 'catalog:'
-        version: 8.0.0-rc.15(0b95571674857bd373e4a8c1d3f70ce6)
+        version: 8.0.0-rc.15(5a4fd9a330490b6438cef36746e29ca2)
       typescript:
         specifier: 'catalog:'
         version: 7.1.0-beta
@@ -4446,7 +4461,7 @@ importers:
         version: link:../../packages/alchemy-test
       prisma:
         specifier: 'catalog:'
-        version: 8.0.0-rc.15(8bb9874378610447cd0c9d7e7aa4c7e2)
+        version: 8.0.0-rc.15(e72624633e472dd5f9e9eaa826687baa)
       typescript:
         specifier: 'catalog:'
         version: 7.1.0-beta
@@ -8209,7 +8224,7 @@ importers:
         version: 0.11.0(hono@4.13.13)
       '@neondatabase/neon-js':
         specifier: 0.7.0-beta
-        version: 0.7.0-beta(8842e81eef6692217ac9a44901b6a883)
+        version: 0.7.0-beta(8a1e0860b8d932838d44068bd29b7b4c)
       '@neondatabase/serverless':
         specifier: 1.1.0
         version: 1.1.0
@@ -9011,7 +9026,7 @@ importers:
         version: 17.4.2
       prisma:
         specifier: 'catalog:'
-        version: 8.0.0-rc.15(8bb9874378610447cd0c9d7e7aa4c7e2)
+        version: 8.0.0-rc.15(e72624633e472dd5f9e9eaa826687baa)
       tsx:
         specifier: 'catalog:'
         version: 4.23.15
@@ -10998,10 +11013,10 @@ importers:
         version: link:../alchemy
       better-auth:
         specifier: 'catalog:'
-        version: 1.7.7(75ee2820b7f4e562a4cd7b89343f7b3b)
+        version: 1.7.7(dd6b7621e8fc8f5c8a64321813cdccc0)
       better-auth-1.6:
         specifier: npm:better-auth@1.6.25
-        version: better-auth@1.6.25(8ad541762575f361a171eb01aeced420)
+        version: better-auth@1.6.25(38526929b628fd871f1ac931a92f9e33)
       drizzle-orm:
         specifier: 1.0.0-rc.5
         version: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4)
@@ -11247,7 +11262,7 @@ importers:
         version: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
       vitest:
         specifier: catalog:cloudflare-test-compat
-        version: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       ws:
         specifier: 'catalog:'
         version: 8.23.1
@@ -12987,7 +13002,7 @@ importers:
         version: 7.10.1
       '@prisma/client':
         specifier: 'catalog:'
-        version: 7.10.1(prisma@8.0.0-rc.15(21c796c6d087267d53f99f2b23d27e18))(typescript@7.1.0-beta)
+        version: 7.10.1(prisma@8.0.0-rc.15(a49cd24b4cc66ca56d0c7ac81e080a43))(typescript@7.1.0-beta)
       '@prisma/orm-family-sql':
         specifier: 'catalog:'
         version: 8.0.0-rc.11(@prisma/cli-engine@0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5))(magicast@0.5.5)(typanion@3.14.0)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -13143,7 +13158,7 @@ importers:
         version: 8.23.1
       prisma:
         specifier: 'catalog:'
-        version: 8.0.0-rc.15(21c796c6d087267d53f99f2b23d27e18)
+        version: 8.0.0-rc.15(a49cd24b4cc66ca56d0c7ac81e080a43)
       prisma7:
         specifier: 'catalog:'
         version: prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta)
@@ -13582,7 +13597,7 @@ importers:
         version: 4.2.0
       prisma:
         specifier: 'catalog:'
-        version: 8.0.0-rc.15(8bb9874378610447cd0c9d7e7aa4c7e2)
+        version: 8.0.0-rc.15(e72624633e472dd5f9e9eaa826687baa)
       typescript:
         specifier: 'catalog:'
         version: 7.1.0-beta
@@ -16968,6 +16983,66 @@ packages:
   '@alloc/quick-lru@5.2.0':
     resolution: {integrity: sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw==}
     engines: {node: '>=10'}
+
+  '@anomaly/tear-cli-darwin-arm64@0.3.1':
+    resolution: {integrity: sha512-c4POHTqXfoz0uVhh4rqWjXiVQ4hNaWAR7gq/uGR/KCDCAt+vgDMcasJzzL9Gi7Fr50lFCAndNq2qPyoRux1TTA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@anomaly/tear-cli-darwin-x64@0.3.1':
+    resolution: {integrity: sha512-UfnIW4Jl4NjVTa9ZRMe+vePyW2xObzuzXmIuV2KkMd8+2xoCYNXomIa03VXFkxo/r3oABjzflv82tFyUGL70VA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@anomaly/tear-cli-linux-arm64@0.3.1':
+    resolution: {integrity: sha512-Icrp4CN5Uo467Su+iG470qGhiHQJbzTFYV/OqPeXwYLbFFhNcm7U9RQc+Z5hDrAmnaogDAQJsSAu2DBNpAxaoA==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@anomaly/tear-cli-linux-x64@0.3.1':
+    resolution: {integrity: sha512-P2Q6m4ExjmyHAJg5l1baQ3yYgYdfPGym9N4KGvQfYrzwVF8OrYCHa9Rw/mopcmMAq79g5FKH6LOnbx4Skq31Fw==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@anomaly/tear-cli-win32-arm64@0.3.1':
+    resolution: {integrity: sha512-PpEaPJyjqwEfqYqfIwJTY0Vo33Uzw6g2FV6iuMz9Y0KHMnfnKs8iy4fH80aUMoL+Otr1wrX/Uw+zNvvw8nIuuA==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@anomaly/tear-cli-win32-x64@0.3.1':
+    resolution: {integrity: sha512-ADweZJMb5LAh870331xhFwgupLQmW63BqnzgFEpnYCfKxkIfXxfvuOE9U2SkSYJcKSJNIrRMte2CTHsJVnghqQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@anomaly/tear@0.3.1':
+    resolution: {integrity: sha512-6js2miEDbKt+cd5QjAwKfN1Ume/9AS1daFE5J4DgOX6QBqRVf5TlfLBvwNAkoJP1qrwsjF2pCiomeKPdV7t5pA==}
+    engines: {node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@jest/globals': '>=29.0.0'
+      effect: 4.2.0
+      jest: '>=29.0.0'
+      jest-environment-node: '>=29.0.0'
+      jest-runner: '>=29.0.0'
+      typescript: '>=5.0.0'
+      vitest: '>=1.0.0'
+    peerDependenciesMeta:
+      '@jest/globals':
+        optional: true
+      effect:
+        optional: true
+      jest:
+        optional: true
+      jest-environment-node:
+        optional: true
+      jest-runner:
+        optional: true
+      typescript:
+        optional: true
+      vitest:
+        optional: true
 
   '@antfu/install-pkg@1.1.0':
     resolution: {integrity: sha512-MGQsmw10ZyI+EJo45CdSER4zEb+p31LpDAFp2Z3gkSd1yqVZGi0Ebx++YTEMonJy4oChEMLsxZ64j8FH6sSqtQ==}
@@ -25046,6 +25121,14 @@ packages:
     resolution: {integrity: sha512-w1+YvwmTkwt5n8yUqEH3IWZ9DsmorCZW/EQ3KYHnqEgIkOZpH54NvW6/Epq3Dzb8H0ifIeYX8PExvrNLIH5FIA==}
     engines: {node: '>=20.19'}
 
+  '@tanstack/oracles@0.0.7':
+    resolution: {integrity: sha512-50AswcGeqU695++Rse0XB++MUJAzAJ2yukWU0ZGwJ/8EM4IuwEjF8dNvra1fWfcYsilI8GUKMEX2Zj26fi29Tw==}
+    engines: {node: '>=20'}
+    hasBin: true
+    peerDependencies:
+      fast-check: ^4.0.0
+      vitest: ^4.1.0 || ^5.0.0
+
   '@tanstack/query-core@5.103.1':
     resolution: {integrity: sha512-rms8HqTGp6zA00dM+cUQ2eBcgzNJefuu5CAMB37i/6MiGT1zulPOytCFu2a0qjLqVR2n1jENPj9woqFQNuCzWA==}
 
@@ -28884,6 +28967,10 @@ packages:
     engines: {node: '>= 10.17.0'}
     hasBin: true
 
+  fast-check@4.11.0:
+    resolution: {integrity: sha512-V4Uc238rhQOdQlc+Gz7JG6SGBtrWnWL8d/6RyiBeCMcNKMhF6DZ0KkAVHJSyNV5r4lA0PmIpZ6iRpTVoz4qjoA==}
+    engines: {node: '>=12.17.0'}
+
   fast-decode-uri-component@1.0.1:
     resolution: {integrity: sha512-WKgKWg5eUxvRZGwW8FvfbaH7AXSh2cL+3j5fMGzUMCxWBJ3dV3a7Wz8y2f/uQ0e3B6WmodD3oS54jTQ9HVTIIg==}
 
@@ -31811,6 +31898,9 @@ packages:
   puppeteer-core@25.4.0:
     resolution: {integrity: sha512-K1plkLOdeoUnGeT1OvdqF3qxl33v+Ra/uH5VyPEhXdMcpvGiEskHzxxEU3fgpccJpJLIipB/rPUsvkZRWeKqOA==}
     engines: {node: '>=22.12.0'}
+
+  pure-rand@8.4.2:
+    resolution: {integrity: sha512-vvuOGgcuPJAirlHvuQw1TrOiw7ptaIXXmIbNuiNOY6lNGJJH49PQ1Kj4nd783nPdQhQdicgOjVI2yI/9BD6/Ng==}
 
   pvtsutils@1.3.6:
     resolution: {integrity: sha512-PLgQXQ6H2FWCaeRak8vvk1GW462lMxB5s3Jm673N82zI4vqtVUPuZdffdZbPDFRoU8kAhItWFtPCWiPpp4/EDg==}
@@ -34760,6 +34850,36 @@ snapshots:
 
   '@alloc/quick-lru@5.2.0': {}
 
+  '@anomaly/tear-cli-darwin-arm64@0.3.1':
+    optional: true
+
+  '@anomaly/tear-cli-darwin-x64@0.3.1':
+    optional: true
+
+  '@anomaly/tear-cli-linux-arm64@0.3.1':
+    optional: true
+
+  '@anomaly/tear-cli-linux-x64@0.3.1':
+    optional: true
+
+  '@anomaly/tear-cli-win32-arm64@0.3.1':
+    optional: true
+
+  '@anomaly/tear-cli-win32-x64@0.3.1':
+    optional: true
+
+  '@anomaly/tear@0.3.1(effect@4.2.0)(typescript@7.1.0-beta)(vitest@5.0.4)':
+    optionalDependencies:
+      '@anomaly/tear-cli-darwin-arm64': 0.3.1
+      '@anomaly/tear-cli-darwin-x64': 0.3.1
+      '@anomaly/tear-cli-linux-arm64': 0.3.1
+      '@anomaly/tear-cli-linux-x64': 0.3.1
+      '@anomaly/tear-cli-win32-arm64': 0.3.1
+      '@anomaly/tear-cli-win32-x64': 0.3.1
+      effect: 4.2.0
+      typescript: 7.1.0-beta
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+
   '@antfu/install-pkg@1.1.0':
     dependencies:
       package-manager-detector: 1.9.0
@@ -36395,11 +36515,11 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@better-auth/api-key@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(better-call@2.0.2(zod@4.5.4))':
+  '@better-auth/api-key@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(better-call@2.0.2(zod@4.5.4))':
     dependencies:
       '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
       '@better-auth/utils': 0.4.2
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       better-call: 2.0.2(zod@4.5.4)
       zod: 4.5.4
 
@@ -36575,14 +36695,14 @@ snapshots:
     optionalDependencies:
       mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
 
-  '@better-auth/passkey@1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)':
+  '@better-auth/passkey@1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)':
     dependencies:
       '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
       '@better-auth/utils': 0.4.2
       '@better-fetch/fetch': 1.3.1
       '@simplewebauthn/browser': 13.3.0
       '@simplewebauthn/server': 13.3.3
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       better-call: 1.3.7(zod@4.5.4)
       nanostores: 1.4.2
       zod: 4.5.4
@@ -36892,7 +37012,7 @@ snapshots:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
       miniflare: 5.20261006.1-alpha(@types/node@26.6.5)
-      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       wrangler: 4.149.0(@cloudflare/workers-types@5.20261117.1)(@types/node@26.6.5)
       zod: 4.5.4
     transitivePeerDependencies:
@@ -37060,21 +37180,21 @@ snapshots:
 
   '@ctrl/tinycolor@4.2.0': {}
 
-  '@daveyplate/better-auth-tanstack@1.3.6(@tanstack/query-core@5.103.1)(@tanstack/react-query@5.103.1(react@19.3.1))(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@daveyplate/better-auth-tanstack@1.3.6(@tanstack/query-core@5.103.1)(@tanstack/react-query@5.103.1(react@19.3.1))(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/query-core': 5.103.1
       '@tanstack/react-query': 5.103.1(react@19.3.1)
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@daveyplate/better-auth-ui@3.4.0(e2ed5a1432ab754e5c8760e8615077ab)':
+  '@daveyplate/better-auth-ui@3.4.0(5e60723f5a184662f412336f39bdb8a8)':
     dependencies:
-      '@better-auth/api-key': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(better-call@2.0.2(zod@4.5.4))
-      '@better-auth/passkey': 1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)
+      '@better-auth/api-key': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(better-call@2.0.2(zod@4.5.4))
+      '@better-auth/passkey': 1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)
       '@better-fetch/fetch': 1.3.1
       '@captchafox/react': 1.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@daveyplate/better-auth-tanstack': 1.3.6(@tanstack/query-core@5.103.1)(@tanstack/react-query@5.103.1(react@19.3.1))(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@daveyplate/better-auth-tanstack': 1.3.6(@tanstack/query-core@5.103.1)(@tanstack/react-query@5.103.1(react@19.3.1))(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hcaptcha/react-hcaptcha': 2.2.0
       '@hookform/resolvers': 5.9.1(@standard-schema/spec@1.1.0)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(arktype@2.2.8)(effect@4.2.0)(react-hook-form@7.88.0(react@19.3.1))(typanion@3.14.0)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4)
       '@instantdb/react': 1.0.67(react@19.3.1)
@@ -37099,7 +37219,7 @@ snapshots:
       '@triplit/client': 1.0.50(typescript@7.1.0-beta)
       '@triplit/react': 1.0.51(react@19.3.1)(typescript@7.1.0-beta)
       '@wojtekmaj/react-recaptcha-v3': 0.1.4(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       better-call: 2.0.2(zod@4.5.4)
       bowser: 2.14.1
       class-variance-authority: 0.7.1
@@ -37719,14 +37839,15 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.73.2
       '@effect/tsgo-win32-x64': 0.73.2
 
-  '@effect/vitest@4.0.0-rc.112(effect@4.2.0)':
+  '@effect/vitest@4.0.0-rc.112(effect@4.2.0)(vitest@5.0.4)':
     dependencies:
       effect: 4.2.0
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
 
   '@effect/vitest@4.2.0(effect@4.2.0)(vitest@4.1.10)':
     dependencies:
       effect: 4.2.0
-      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
 
   '@effect/vitest@4.2.0(effect@4.2.0)(vitest@5.0.4)':
     dependencies:
@@ -39282,15 +39403,15 @@ snapshots:
 
   '@neon/sdk@6.0.0': {}
 
-  '@neondatabase/auth-ui@0.3.0-beta(c385f8765c0150d1f3e1c9aa6f219383)':
+  '@neondatabase/auth-ui@0.3.0-beta(511ac1cfa881e498a33216fd26fc926d)':
     dependencies:
-      '@better-auth/passkey': 1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)
+      '@better-auth/passkey': 1.6.23(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@opentelemetry/api@1.10.0)(better-call@2.0.2(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0))(better-call@1.3.7(zod@4.5.4))(nanostores@1.4.2)
       '@captchafox/react': 1.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@daveyplate/better-auth-ui': 3.4.0(e2ed5a1432ab754e5c8760e8615077ab)
+      '@daveyplate/better-auth-ui': 3.4.0(5e60723f5a184662f412336f39bdb8a8)
       '@hcaptcha/react-hcaptcha': 1.17.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hookform/resolvers': 5.9.1(@standard-schema/spec@1.1.0)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(arktype@2.2.8)(effect@4.2.0)(react-hook-form@7.88.0(react@19.3.1))(typanion@3.14.0)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4)
       '@marsidev/react-turnstile': 1.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@neondatabase/auth': 0.5.0-beta(23a5d7a69cd293b131cd2c86a68c43ef)
+      '@neondatabase/auth': 0.5.0-beta(077f2fe035f49957c83009229553b576)
       '@radix-ui/react-avatar': 1.2.6(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-checkbox': 1.3.11(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-context': 1.2.2(@types/react@19.3.0)(react@19.3.1)
@@ -39305,7 +39426,7 @@ snapshots:
       '@radix-ui/react-use-callback-ref': 1.1.4(@types/react@19.3.0)(react@19.3.1)
       '@radix-ui/react-use-layout-effect': 1.1.4(@types/react@19.3.0)(react@19.3.1)
       '@wojtekmaj/react-recaptcha-v3': 0.1.4(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       better-call: 1.3.7(zod@4.5.4)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
@@ -39380,12 +39501,12 @@ snapshots:
       - vue
       - yup
 
-  '@neondatabase/auth@0.5.0-beta(23a5d7a69cd293b131cd2c86a68c43ef)':
+  '@neondatabase/auth@0.5.0-beta(077f2fe035f49957c83009229553b576)':
     dependencies:
       '@better-fetch/fetch': 1.3.1
-      '@neondatabase/auth-ui': 0.3.0-beta(c385f8765c0150d1f3e1c9aa6f219383)
+      '@neondatabase/auth-ui': 0.3.0-beta(511ac1cfa881e498a33216fd26fc926d)
       '@supabase/auth-js': 2.79.0
-      better-auth: 1.6.23(880b5c8351ed7071b35bb1efdd3bd744)
+      better-auth: 1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0)
       jose: 6.2.5
       zod: 4.5.4
     optionalDependencies:
@@ -39446,9 +39567,9 @@ snapshots:
       - vue
       - yup
 
-  '@neondatabase/neon-js@0.7.0-beta(8842e81eef6692217ac9a44901b6a883)':
+  '@neondatabase/neon-js@0.7.0-beta(8a1e0860b8d932838d44068bd29b7b4c)':
     dependencies:
-      '@neondatabase/auth': 0.5.0-beta(23a5d7a69cd293b131cd2c86a68c43ef)
+      '@neondatabase/auth': 0.5.0-beta(077f2fe035f49957c83009229553b576)
       '@neondatabase/postgrest-js': 0.2.0-beta
       meow: 14.0.0
       pg: 8.23.1
@@ -42872,18 +42993,18 @@ snapshots:
       typescript: 7.1.0-beta
     optional: true
 
-  '@prisma/client@7.10.1(prisma@8.0.0-rc.15(21c796c6d087267d53f99f2b23d27e18))(typescript@7.1.0-beta)':
+  '@prisma/client@7.10.1(prisma@8.0.0-rc.15(a49cd24b4cc66ca56d0c7ac81e080a43))(typescript@7.1.0-beta)':
     dependencies:
       '@prisma/client-runtime-utils': 7.10.1
     optionalDependencies:
-      prisma: 8.0.0-rc.15(21c796c6d087267d53f99f2b23d27e18)
+      prisma: 8.0.0-rc.15(a49cd24b4cc66ca56d0c7ac81e080a43)
       typescript: 7.1.0-beta
 
-  '@prisma/composer-cli@0.20.0(2d1fa9637b334b5a2e1519feea3d50c2)':
+  '@prisma/composer-cli@0.20.0(00aa83561d4399ac12fba30335a87c21)':
     dependencies:
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer': 0.20.0(92756bbf05da28673923945b9cc4fc8b)
-      alchemy: 2.0.0-beta.74(6340c83280042635cd6bbccd48d2595d)
+      '@prisma/composer': 0.20.0(5bad4fa7120e7ecf15f92516ef9acd83)
+      alchemy: 2.0.0-beta.74(fd15f71756c31625e4bbed7b27a1f1a9)
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
       effect: 4.2.0
@@ -42913,11 +43034,11 @@ snapshots:
       - vitest
       - ws
 
-  '@prisma/composer-cli@0.20.0(ab6dcb45f9fb4c3d78f5fa2b2f79401d)':
+  '@prisma/composer-cli@0.20.0(2d39fbb31f817bb77ef92861ced33a9b)':
     dependencies:
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer': 0.20.0(1212d44af93a3441c88c299bf568e9be)
-      alchemy: 2.0.0-beta.74(833fda0a76290c1a21c17e942e594b3e)
+      '@prisma/composer': 0.20.0(d5a2882f1e2fd9f1c7c34007b953a8fb)
+      alchemy: 2.0.0-beta.74(cc490ff7fd41aa70a81a2fc1c683ca26)
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
       effect: 4.2.0
@@ -42947,11 +43068,11 @@ snapshots:
       - vitest
       - ws
 
-  '@prisma/composer-cli@0.20.0(ec6cf2b99687315ae8fa817a6e5be28f)':
+  '@prisma/composer-cli@0.20.0(c3b490c65d40cf311c70718ef5661b33)':
     dependencies:
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer': 0.20.0(8752734383a1278f7f7a1112b1e3d7fc)
-      alchemy: 2.0.0-beta.74(a25c25ff04b6066a8bdfcfaf3b9e55e8)
+      '@prisma/composer': 0.20.0(03fed92128bcf869c32b0dc983afe581)
+      alchemy: 2.0.0-beta.74(62f2498b569afa74ce3d0991f65fe75f)
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
       effect: 4.2.0
@@ -42981,14 +43102,14 @@ snapshots:
       - vitest
       - ws
 
-  '@prisma/composer@0.20.0(1212d44af93a3441c88c299bf568e9be)':
+  '@prisma/composer@0.20.0(03fed92128bcf869c32b0dc983afe581)':
     dependencies:
       '@effect/sql-d1': 4.2.0(effect@4.2.0)
       '@effect/sql-sqlite-do': 4.2.0(effect@4.2.0)
-      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)
+      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)(vitest@5.0.4)
       '@prisma/management-api-sdk': 1.69.0
       '@standard-schema/spec': 1.1.0
-      alchemy: 2.0.0-beta.74(833fda0a76290c1a21c17e942e594b3e)
+      alchemy: 2.0.0-beta.74(62f2498b569afa74ce3d0991f65fe75f)
       arktype: 2.2.8
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
@@ -43019,14 +43140,14 @@ snapshots:
       - vitest
       - ws
 
-  '@prisma/composer@0.20.0(8752734383a1278f7f7a1112b1e3d7fc)':
+  '@prisma/composer@0.20.0(5bad4fa7120e7ecf15f92516ef9acd83)':
     dependencies:
       '@effect/sql-d1': 4.2.0(effect@4.2.0)
       '@effect/sql-sqlite-do': 4.2.0(effect@4.2.0)
-      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)
+      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)(vitest@5.0.4)
       '@prisma/management-api-sdk': 1.69.0
       '@standard-schema/spec': 1.1.0
-      alchemy: 2.0.0-beta.74(a25c25ff04b6066a8bdfcfaf3b9e55e8)
+      alchemy: 2.0.0-beta.74(fd15f71756c31625e4bbed7b27a1f1a9)
       arktype: 2.2.8
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
@@ -43057,14 +43178,14 @@ snapshots:
       - vitest
       - ws
 
-  '@prisma/composer@0.20.0(92756bbf05da28673923945b9cc4fc8b)':
+  '@prisma/composer@0.20.0(d5a2882f1e2fd9f1c7c34007b953a8fb)':
     dependencies:
       '@effect/sql-d1': 4.2.0(effect@4.2.0)
       '@effect/sql-sqlite-do': 4.2.0(effect@4.2.0)
-      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)
+      '@effect/vitest': 4.0.0-rc.112(effect@4.2.0)(vitest@5.0.4)
       '@prisma/management-api-sdk': 1.69.0
       '@standard-schema/spec': 1.1.0
-      alchemy: 2.0.0-beta.74(6340c83280042635cd6bbccd48d2595d)
+      alchemy: 2.0.0-beta.74(cc490ff7fd41aa70a81a2fc1c683ca26)
       arktype: 2.2.8
       c12: 3.3.4(magicast@0.5.5)
       cross-spawn: 7.0.6
@@ -46528,6 +46649,11 @@ snapshots:
 
   '@tanstack/history@1.162.5': {}
 
+  '@tanstack/oracles@0.0.7(fast-check@4.11.0)(vitest@5.0.4)':
+    dependencies:
+      fast-check: 4.11.0
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+
   '@tanstack/query-core@5.103.1': {}
 
   '@tanstack/react-devtools@0.10.15(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(csstype@3.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
@@ -48763,71 +48889,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  alchemy@2.0.0-beta.74(6340c83280042635cd6bbccd48d2595d):
-    dependencies:
-      '@alchemy.run/cloudflare-runtime': 2.0.0-beta.74(@distilled.cloud/cloudflare@1.0.0-rc.6(effect@4.2.0))(@effect/platform-bun@4.2.0(effect@4.2.0))(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0)))(@types/node@26.6.5)(effect@4.2.0)(rolldown@1.2.16)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
-      '@alchemy.run/floci': 2.0.0-beta.74(effect@4.2.0)
-      '@alchemy.run/node-utils': 2.0.0-beta.74
-      '@aws-sdk/credential-providers': 3.1136.0
-      '@clack/prompts': 1.8.1
-      '@distilled.cloud/aws': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/axiom': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/cloudflare': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/core': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/fly-io': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/hetzner': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/neon': 1.0.0-rc.6(effect@4.2.0)
-      '@distilled.cloud/planetscale': 1.0.0-rc.6(effect@4.2.0)
-      '@effect/sql-d1': 4.2.0(effect@4.2.0)
-      '@effect/sql-sqlite-do': 4.2.0(effect@4.2.0)
-      '@effect/vitest': 4.2.0(effect@4.2.0)(vitest@5.0.4)
-      '@libsql/client': 0.17.4
-      '@octokit/rest': 22.0.1
-      '@octokit/webhooks': 14.2.0
-      '@prisma/dev': 0.20.0(typescript@7.1.0-beta)
-      '@smithy/node-config-provider': 4.6.0
-      '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.19.0
-      '@types/aws-lambda': 8.10.164
-      aws4fetch: 1.0.20
-      capnweb: 0.6.1
-      effect: 4.2.0
-      fast-glob: 3.3.3
-      fast-xml-parser: 5.11.2
-      ink: 6.8.0(@types/react@19.3.0)(react-devtools-core@7.0.1)(react@19.3.1)
-      jszip: 3.10.2
-      libsodium-wrappers: 0.8.4
-      pathe: 2.0.3
-      picomatch: 4.0.7
-      react: 19.3.1
-      rolldown: 1.2.16
-      undici: 7.30.1
-      yaml: 2.9.1
-    optionalDependencies:
-      '@aws/durable-execution-sdk-js': 2.6.0
-      '@effect/platform-bun': 4.2.0(effect@4.2.0)
-      '@effect/platform-node': 4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0))
-      '@effect/sql-mysql2': 4.2.0(@types/node@26.6.5)(effect@4.2.0)
-      '@effect/sql-pg': 4.2.0(effect@4.2.0)
-      '@vercel/nft': 1.11.0(rollup@4.65.1)(supports-color@10.2.2)
-      drizzle-kit: 1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.22.0)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4))
-      drizzle-orm: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.22.0)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4)
-      mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
-      mysql2: 3.24.5(@types/node@26.6.5)
-      pg: 8.22.0
-      vite: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
-      ws: 8.23.1
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@types/react'
-      - bufferutil
-      - proxy-agent
-      - react-devtools-core
-      - typescript
-      - utf-8-validate
-      - vitest
-
-  alchemy@2.0.0-beta.74(833fda0a76290c1a21c17e942e594b3e):
+  alchemy@2.0.0-beta.74(62f2498b569afa74ce3d0991f65fe75f):
     dependencies:
       '@alchemy.run/cloudflare-runtime': 2.0.0-beta.74(@distilled.cloud/cloudflare@1.0.0-rc.6(effect@4.2.0))(@effect/platform-bun@4.2.0(effect@4.2.0))(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0)))(@types/node@26.6.5)(effect@4.2.0)(rolldown@1.2.16)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       '@alchemy.run/floci': 2.0.0-beta.74(effect@4.2.0)
@@ -48891,7 +48953,7 @@ snapshots:
       - utf-8-validate
       - vitest
 
-  alchemy@2.0.0-beta.74(a25c25ff04b6066a8bdfcfaf3b9e55e8):
+  alchemy@2.0.0-beta.74(cc490ff7fd41aa70a81a2fc1c683ca26):
     dependencies:
       '@alchemy.run/cloudflare-runtime': 2.0.0-beta.74(@distilled.cloud/cloudflare@1.0.0-rc.6(effect@4.2.0))(@effect/platform-bun@4.2.0(effect@4.2.0))(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0)))(@types/node@26.6.5)(effect@4.2.0)(rolldown@1.2.16)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       '@alchemy.run/floci': 2.0.0-beta.74(effect@4.2.0)
@@ -48944,6 +49006,70 @@ snapshots:
       mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
       mysql2: 3.24.5(@types/node@26.6.5)
       pg: 8.23.1
+      vite: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
+      ws: 8.23.1
+    transitivePeerDependencies:
+      - '@types/node'
+      - '@types/react'
+      - bufferutil
+      - proxy-agent
+      - react-devtools-core
+      - typescript
+      - utf-8-validate
+      - vitest
+
+  alchemy@2.0.0-beta.74(fd15f71756c31625e4bbed7b27a1f1a9):
+    dependencies:
+      '@alchemy.run/cloudflare-runtime': 2.0.0-beta.74(@distilled.cloud/cloudflare@1.0.0-rc.6(effect@4.2.0))(@effect/platform-bun@4.2.0(effect@4.2.0))(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0)))(@types/node@26.6.5)(effect@4.2.0)(rolldown@1.2.16)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@alchemy.run/floci': 2.0.0-beta.74(effect@4.2.0)
+      '@alchemy.run/node-utils': 2.0.0-beta.74
+      '@aws-sdk/credential-providers': 3.1136.0
+      '@clack/prompts': 1.8.1
+      '@distilled.cloud/aws': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/axiom': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/cloudflare': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/core': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/fly-io': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/hetzner': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/neon': 1.0.0-rc.6(effect@4.2.0)
+      '@distilled.cloud/planetscale': 1.0.0-rc.6(effect@4.2.0)
+      '@effect/sql-d1': 4.2.0(effect@4.2.0)
+      '@effect/sql-sqlite-do': 4.2.0(effect@4.2.0)
+      '@effect/vitest': 4.2.0(effect@4.2.0)(vitest@5.0.4)
+      '@libsql/client': 0.17.4
+      '@octokit/rest': 22.0.1
+      '@octokit/webhooks': 14.2.0
+      '@prisma/dev': 0.20.0(typescript@7.1.0-beta)
+      '@smithy/node-config-provider': 4.6.0
+      '@smithy/shared-ini-file-loader': 4.7.2
+      '@smithy/types': 4.19.0
+      '@types/aws-lambda': 8.10.164
+      aws4fetch: 1.0.20
+      capnweb: 0.6.1
+      effect: 4.2.0
+      fast-glob: 3.3.3
+      fast-xml-parser: 5.11.2
+      ink: 6.8.0(@types/react@19.3.0)(react-devtools-core@7.0.1)(react@19.3.1)
+      jszip: 3.10.2
+      libsodium-wrappers: 0.8.4
+      pathe: 2.0.3
+      picomatch: 4.0.7
+      react: 19.3.1
+      rolldown: 1.2.16
+      undici: 7.30.1
+      yaml: 2.9.1
+    optionalDependencies:
+      '@aws/durable-execution-sdk-js': 2.6.0
+      '@effect/platform-bun': 4.2.0(effect@4.2.0)
+      '@effect/platform-node': 4.2.0(effect@4.2.0)(redis@6.2.1(@opentelemetry/api@1.10.0))
+      '@effect/sql-mysql2': 4.2.0(@types/node@26.6.5)(effect@4.2.0)
+      '@effect/sql-pg': 4.2.0(effect@4.2.0)
+      '@vercel/nft': 1.11.0(rollup@4.65.1)(supports-color@10.2.2)
+      drizzle-kit: 1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.22.0)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4))
+      drizzle-orm: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.22.0)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4)
+      mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
+      mysql2: 3.24.5(@types/node@26.6.5)
+      pg: 8.22.0
       vite: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
       ws: 8.23.1
     transitivePeerDependencies:
@@ -49387,7 +49513,7 @@ snapshots:
 
   before-after-hook@4.0.0: {}
 
-  better-auth@1.6.23(880b5c8351ed7071b35bb1efdd3bd744):
+  better-auth@1.6.23(e228db9f70dfc5cac6b4ada1f8d245b0):
     dependencies:
       '@better-auth/core': 1.6.23(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@cloudflare/workers-types@5.20261117.1)(@opentelemetry/api@1.10.0)(better-call@1.3.7(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
       '@better-auth/drizzle-adapter': 1.6.23(@better-auth/core@1.6.23(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@cloudflare/workers-types@5.20261117.1)(@opentelemetry/api@1.10.0)(better-call@1.3.7(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4))
@@ -49421,13 +49547,13 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       solid-js: 1.9.17
       svelte: 5.57.3
-      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       vue: 3.5.44(typescript@7.1.0-beta)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@opentelemetry/api'
 
-  better-auth@1.6.25(8ad541762575f361a171eb01aeced420):
+  better-auth@1.6.25(38526929b628fd871f1ac931a92f9e33):
     dependencies:
       '@better-auth/core': 1.6.25(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@cloudflare/workers-types@5.20261117.1)(@opentelemetry/api@1.10.0)(better-call@1.3.7(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
       '@better-auth/drizzle-adapter': 1.6.25(@better-auth/core@1.6.25(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(@cloudflare/workers-types@5.20261117.1)(@opentelemetry/api@1.10.0)(better-call@1.3.7(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4))
@@ -49461,49 +49587,10 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       solid-js: 1.9.17
       svelte: 5.57.3
-      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
       vue: 3.5.44(typescript@7.1.0-beta)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
-      - '@opentelemetry/api'
-
-  better-auth@1.7.7(75ee2820b7f4e562a4cd7b89343f7b3b):
-    dependencies:
-      '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
-      '@better-auth/drizzle-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4))
-      '@better-auth/kysely-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(kysely@0.29.6)
-      '@better-auth/memory-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)
-      '@better-auth/mongo-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(mongodb@6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9))
-      '@better-auth/prisma-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))(typescript@7.1.0-beta))(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))
-      '@better-auth/telemetry': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)
-      '@better-auth/utils': 0.4.2
-      '@better-fetch/fetch': 1.3.2
-      '@noble/ciphers': 2.3.0
-      '@noble/hashes': 2.3.0
-      better-call: 1.4.0(zod@4.5.4)
-      defu: 6.1.7
-      jose: 6.2.8
-      kysely: 0.29.6
-      nanostores: 1.4.2
-      zod: 4.5.4
-    optionalDependencies:
-      '@prisma/client': 7.10.1(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))(typescript@7.1.0-beta)
-      '@tanstack/react-start': 1.169.4(@vitejs/plugin-rsc@0.5.38(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(react@19.3.1)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.2.16)(rollup@4.65.1)(supports-color@10.2.2)(vite-plugin-solid@2.11.14(solid-js@1.9.17)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
-      '@tanstack/solid-start': 1.169.4(@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.65.1)(solid-js@1.9.17)(supports-color@10.2.2)(vite-plugin-solid@2.11.14(solid-js@1.9.17)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
-      drizzle-kit: 1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4))
-      drizzle-orm: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4)
-      mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
-      mysql2: 3.24.5(@types/node@26.6.5)
-      next: 16.4.6(@babel/core@8.0.7)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.0)(@types/node@26.6.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      pg: 8.23.1
-      prisma: 7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta)
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      solid-js: 1.9.17
-      svelte: 5.57.3
-      vitest: 4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
-      vue: 3.5.44(typescript@7.1.0-beta)
-    transitivePeerDependencies:
       - '@opentelemetry/api'
 
   better-auth@1.7.7(da3a15778fec6bccb07827a1e5c86814):
@@ -49531,6 +49618,45 @@ snapshots:
       '@tanstack/solid-start': 1.169.4(@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.65.1)(solid-js@1.9.17)(supports-color@10.2.2)(vite-plugin-solid@2.11.14(solid-js@1.9.17)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
       drizzle-kit: 1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4))
       drizzle-orm: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.4.3)(@libsql/client@0.18.0)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.4.2(typescript@7.1.0-beta))(zod@4.5.4)
+      mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
+      mysql2: 3.24.5(@types/node@26.6.5)
+      next: 16.4.6(@babel/core@8.0.7)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.0)(@types/node@26.6.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      pg: 8.23.1
+      prisma: 7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      solid-js: 1.9.17
+      svelte: 5.57.3
+      vitest: 5.0.4(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
+      vue: 3.5.44(typescript@7.1.0-beta)
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
+
+  better-auth@1.7.7(dd6b7621e8fc8f5c8a64321813cdccc0):
+    dependencies:
+      '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2)
+      '@better-auth/drizzle-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4))
+      '@better-auth/kysely-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(kysely@0.29.6)
+      '@better-auth/memory-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)
+      '@better-auth/mongo-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(mongodb@6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9))
+      '@better-auth/prisma-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))(typescript@7.1.0-beta))(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))
+      '@better-auth/telemetry': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.5.4))(jose@6.2.8)(kysely@0.29.6)(nanostores@1.4.2))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)
+      '@better-auth/utils': 0.4.2
+      '@better-fetch/fetch': 1.3.2
+      '@noble/ciphers': 2.3.0
+      '@noble/hashes': 2.3.0
+      better-call: 1.4.0(zod@4.5.4)
+      defu: 6.1.7
+      jose: 6.2.8
+      kysely: 0.29.6
+      nanostores: 1.4.2
+      zod: 4.5.4
+    optionalDependencies:
+      '@prisma/client': 7.10.1(prisma@7.10.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.0-beta))(typescript@7.1.0-beta)
+      '@tanstack/react-start': 1.169.4(@vitejs/plugin-rsc@0.5.38(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(react@19.3.1)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.2.16)(rollup@4.65.1)(supports-color@10.2.2)(vite-plugin-solid@2.11.14(solid-js@1.9.17)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
+      '@tanstack/solid-start': 1.169.4(@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.65.1)(solid-js@1.9.17)(supports-color@10.2.2)(vite-plugin-solid@2.11.14(solid-js@1.9.17)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(webpack@5.105.0(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
+      drizzle-kit: 1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4))
+      drizzle-orm: 1.0.0-rc.5(@cloudflare/workers-types@5.20261117.1)(@effect/sql-d1@4.2.0(effect@4.2.0))(@effect/sql-libsql@4.2.0(effect@4.2.0))(@effect/sql-mysql2@4.2.0(@types/node@26.6.5)(effect@4.2.0))(@effect/sql-pg@4.2.0(effect@4.2.0))(@effect/sql-sqlite-bun@4.1.0(effect@4.2.0))(@effect/sql-sqlite-do@4.2.0(effect@4.2.0))(@effect/sql-sqlite-node@4.1.0(effect@4.2.0))(@electric-sql/pglite@0.3.15)(@libsql/client@0.17.4)(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.10.0)(@types/pg@8.20.4)(arktype@2.2.8)(bun-types@1.4.3)(effect@4.2.0)(mysql2@3.24.5(@types/node@26.6.5))(pg@8.23.1)(postgres@3.4.7)(typebox@1.3.27)(valibot@1.2.0(typescript@7.1.0-beta))(zod@4.5.4)
       mongodb: 6.21.0(@aws-sdk/credential-providers@3.1136.0)(socks@2.8.9)
       mysql2: 3.24.5(@types/node@26.6.5)
       next: 16.4.6(@babel/core@8.0.7)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.0)(@types/node@26.6.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -51021,6 +51147,10 @@ snapshots:
       '@types/yauzl': 2.10.3
     transitivePeerDependencies:
       - supports-color
+
+  fast-check@4.11.0:
+    dependencies:
+      pure-rand: 8.4.2
 
   fast-decode-uri-component@1.0.1: {}
 
@@ -55979,11 +56109,11 @@ snapshots:
       - react
       - react-dom
 
-  prisma@8.0.0-rc.15(0b95571674857bd373e4a8c1d3f70ce6):
+  prisma@8.0.0-rc.15(5a4fd9a330490b6438cef36746e29ca2):
     dependencies:
       '@manypkg/tools': 2.1.2
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer-cli': 0.20.0(2d1fa9637b334b5a2e1519feea3d50c2)
+      '@prisma/composer-cli': 0.20.0(00aa83561d4399ac12fba30335a87c21)
       '@prisma/compute-sdk': 0.42.0(@prisma/management-api-sdk@1.69.0)(rollup@4.65.1)(supports-color@10.2.2)
       '@prisma/management-api-sdk': 1.69.0
       '@prisma/orm-toolchain': 8.0.0-rc.11(@prisma/cli-engine@0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5))(magicast@0.5.5)(typanion@3.14.0)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -56025,11 +56155,11 @@ snapshots:
       - vitest
       - ws
 
-  prisma@8.0.0-rc.15(21c796c6d087267d53f99f2b23d27e18):
+  prisma@8.0.0-rc.15(a49cd24b4cc66ca56d0c7ac81e080a43):
     dependencies:
       '@manypkg/tools': 2.1.2
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer-cli': 0.20.0(ec6cf2b99687315ae8fa817a6e5be28f)
+      '@prisma/composer-cli': 0.20.0(2d39fbb31f817bb77ef92861ced33a9b)
       '@prisma/compute-sdk': 0.42.0(@prisma/management-api-sdk@1.69.0)(rollup@4.65.1)(supports-color@10.2.2)
       '@prisma/management-api-sdk': 1.69.0
       '@prisma/orm-toolchain': 8.0.0-rc.11(@prisma/cli-engine@0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5))(magicast@0.5.5)(typanion@3.14.0)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -56071,11 +56201,11 @@ snapshots:
       - vitest
       - ws
 
-  prisma@8.0.0-rc.15(8bb9874378610447cd0c9d7e7aa4c7e2):
+  prisma@8.0.0-rc.15(e72624633e472dd5f9e9eaa826687baa):
     dependencies:
       '@manypkg/tools': 2.1.2
       '@prisma/cli-engine': 0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5)
-      '@prisma/composer-cli': 0.20.0(ab6dcb45f9fb4c3d78f5fa2b2f79401d)
+      '@prisma/composer-cli': 0.20.0(c3b490c65d40cf311c70718ef5661b33)
       '@prisma/compute-sdk': 0.42.0(@prisma/management-api-sdk@1.69.0)(rollup@4.65.1)(supports-color@10.2.2)
       '@prisma/management-api-sdk': 1.69.0
       '@prisma/orm-toolchain': 8.0.0-rc.11(@prisma/cli-engine@0.4.0(@prisma/management-api-sdk@1.69.0)(magicast@0.5.5))(magicast@0.5.5)(typanion@3.14.0)(typescript@7.1.0-beta)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -56214,6 +56344,8 @@ snapshots:
       - proxy-agent
       - utf-8-validate
       - yauzl
+
+  pure-rand@8.4.2: {}
 
   pvtsutils@1.3.6:
     dependencies:
@@ -59299,7 +59431,7 @@ snapshots:
     optionalDependencies:
       vite: 8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)
 
-  vitest@4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.10(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.4)(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.10
       '@vitest/mocker': 4.1.10(vite@8.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -59324,6 +59456,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       '@types/node': 26.6.5
+      '@vitest/coverage-v8': 5.0.4(vitest@5.0.4)
     transitivePeerDependencies:
       - msw
 

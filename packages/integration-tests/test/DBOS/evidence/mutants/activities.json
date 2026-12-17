@@ -1,0 +1,50 @@
+[
+  {
+    "id": "only-on-resume",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "run.completed.get(name)",
+    "replace": "Context.get(run.instance.workflow.annotations, Workflow.SuspendOnFailure) ? run.completed.get(name) : undefined",
+    "intent": "Reproduce the old native behavior for ordinary workflows.",
+    "author": "DBOS compatibility suite"
+  },
+  {
+    "id": "merge-attempts",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "const name = `${activity.name}/${attempt}`;",
+    "replace": "const name = activity.name;",
+    "intent": "Replay a different retry's result.",
+    "author": "DBOS compatibility suite"
+  },
+  {
+    "id": "reserve-prefix",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "!instance.awaitedDeferreds.has(deferred.name)",
+    "replace": "deferred.name.startsWith(\"raceAll/\")",
+    "intent": "Treat an ordinary signal with a race-like name as a cache lookup.",
+    "author": "DBOS compatibility suite"
+  },
+  {
+    "id": "raw-step-name",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "postgresName(stepName)",
+    "replace": "stepName",
+    "intent": "Submit names containing NUL directly as Postgres text.",
+    "author": "DBOS compatibility suite"
+  },
+  {
+    "id": "retry-as-new-command",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "makeCurrentActivity(workflow._tag, executionId, activity.name)",
+    "replace": "makeCurrentActivity(workflow._tag, executionId, activity.name + '/' + attempt)",
+    "intent": "Give a retried saga step fresh command IDs and apply both increments twice.",
+    "author": "DBOS compatibility suite"
+  },
+  {
+    "id": "orphan-on-timeout",
+    "source": "packages/dbos/src/internal/Activities.ts",
+    "find": "AbortSignal.any([signal, cancelSignal, ...(timeoutSignal ? [timeoutSignal] : [])])",
+    "replace": "AbortSignal.any([signal, cancelSignal])",
+    "intent": "Let a timed-out DBOS step leave its Effect fiber running.",
+    "author": "DBOS compatibility suite"
+  }
+]
